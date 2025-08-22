@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RONI.SHOP</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #ffffff;
+        }
+
+        
+        .main-title {
+            background-color: #222;
+            color: rgb(244, 242, 242);
+            padding: 20px 0;
+            text-align: center;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        
+        header {
+            background-color: #f4f6f6;
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            color: #333;
+            border-bottom: 1px solid #ccc;
+        }
+
+        
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+            padding: 30px 20px;
+        }
+
+        .card {
+            width: 150px;
+            text-align: center;
+            background-color: white;
+            padding: 10px;
+            border-radius: 12px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h4 {
+            margin-top: 8px;
+            font-size: 16px;
+            color: #444;
+        }
+
+        
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-title">RONI.SHOP</div>
+
+    
+    <header>
+        SIZ QALEGEN TOVARLAR!!!
+    </header>
+
+    
+    <div class="gallery">
+        {% for i in clothes %}
+            <div class="card">
+                <a href="{% url 'detail' i.id  %}"></a>
+                <img src="{{ i.image.url }}" alt="Soat rasmi">
+                <h4>
+                    <a href="{% url 'detail' i.id %}"
+                    > {{ i.product }}</a>
+                
+                </h4>
+
+            </div>
+        {% endfor %}
+    </div>
+
+    
+    <footer>
+        &copy;TEK BIZLERDE!!!
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
